@@ -1,0 +1,37 @@
+{
+  "title": "THE THING ON ROUTE 9",
+  "scenes": [
+    {
+      "duration": 6,
+      "location": "Pine Ridge Motel \u2014 11:47 PM",
+      "background": "motel",
+      "action": "standing",
+      "narration": "Two young hunters checked into a motel after reports of strange lights on Route 9.",
+      "dialogue": "ALEX: Tell me you saw that outside."
+    },
+    {
+      "duration": 7,
+      "location": "Route 9 \u2014 Deep in the woods",
+      "background": "forest",
+      "action": "walking",
+      "narration": "A trail of glowing footprints led them away from the road and into the trees.",
+      "dialogue": "JAMIE: Those footprints are getting warmer."
+    },
+    {
+      "duration": 7,
+      "location": "Abandoned roadside diner",
+      "background": "night",
+      "action": "standing",
+      "narration": "Inside the empty diner, the radio switched on by itself. A voice whispered their names.",
+      "dialogue": "ALEX: We are definitely not alone."
+    },
+    {
+      "duration": 7,
+      "location": "Route 9 \u2014 Before sunrise",
+      "background": "road",
+      "action": "running",
+      "narration": "They escaped just before sunrise. But something had followed them back to the car.",
+      "dialogue": "JAMIE: Alex... don't look in the back seat."
+    }
+  ]
+}
